@@ -1,0 +1,48 @@
+{
+  "name": "economico",
+  "displayName": "Economico",
+  "description": "Economico: the ERP for ambitious founders and their agents.\n\nClaude records what you charge, what each customer agreed to, what they used and what it costs to serve them, as real double-entry books. Financial statements, cash, burn, runway and revenue all come from that one record. Ask what your burn is, then ask which customer, agreement or assumption changed it. Try it on the TinyCRM Studio demo first.\n\nThe plugin connects to https://economi.co/mcp/claude after you sign in to Economico and choose the business it may use. What it can change: it records into your books and can reverse a recorded entry, imports from a Stripe account you connected, and emails an invitation to a coworker you name. It does not itself email your customers or other businesses, create public links, move money, buy or cancel plans, sign agreements or file taxes. Invoicing by email, shared report links and paid plans are in the full setup at economi.co/connect/; automatic invoice, reminder or receipt email you turn on there also runs when this plugin records the invoice or payment, and its invoice links open without sign-in. Burn and runway depend on the records and assumptions supplied.",
+  "version": "3.0.1",
+  "author": {
+    "name": "Economico",
+    "email": "support@economi.co"
+  },
+  "homepage": "https://economi.co",
+  "privacyPolicyUrl": "https://economi.co/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "bookkeeping",
+    "accounting",
+    "double-entry",
+    "ledger",
+    "accounts-receivable",
+    "expenses",
+    "burn-rate",
+    "runway",
+    "startup-finance",
+    "founder",
+    "mcp"
+  ],
+  "skills": [
+    "./economico",
+    "./setup-company",
+    "./manage-sales",
+    "./manage-vendors",
+    "./manage-people",
+    "./hiring",
+    "./fundraise",
+    "./plan-and-track",
+    "./investor-update"
+  ],
+  "mcpServers": {
+    "economico": {
+      "type": "http",
+      "url": "https://economi.co/mcp/claude"
+    }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://economi.co/connect/",
+  "supportUrl": "https://github.com/economico/cfo-skills/issues",
+  "termsOfServiceUrl": "https://economi.co/agreements/"
+}
