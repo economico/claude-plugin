@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.2 (2026-12-18)
+
+- The listing leads with the current messaging: the custom ERP for founders who build with
+  agents, and the deterministic business context Claude gets.
+- Support links point at `economico/claude-plugin` issues.
+
 ## 3.0.1 (2026-12-17)
 
 - Connection and listing wording follows the current plans.

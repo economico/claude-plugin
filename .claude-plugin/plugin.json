@@ -1,8 +1,8 @@
 {
   "name": "economico",
   "displayName": "Economico",
-  "description": "Economico: the ERP for ambitious founders and their agents.\n\nClaude records what you charge, what each customer agreed to, what they used and what it costs to serve them, as real double-entry books. Financial statements, cash, burn, runway and revenue all come from that one record. Ask what your burn is, then ask which customer, agreement or assumption changed it. Try it on the TinyCRM Studio demo first.\n\nThe plugin connects to https://economi.co/mcp/claude after you sign in to Economico and choose the business it may use. What it can change: it records into your books and can reverse a recorded entry, imports from a Stripe account you connected, and emails an invitation to a coworker you name. It does not itself email your customers or other businesses, create public links, move money, buy or cancel plans, sign agreements or file taxes. Invoicing by email, shared report links and paid plans are in the full setup at economi.co/connect/; automatic invoice, reminder or receipt email you turn on there also runs when this plugin records the invoice or payment, and its invoice links open without sign-in. Burn and runway depend on the records and assumptions supplied.",
-  "version": "3.0.1",
+  "description": "Economico is the custom ERP for founders who build with agents. An ERP shaped like your business, not your business bent to fit an ERP.\n\nClaude learns how your business actually makes money, so you know your burn, runway and who owes you without waiting on anyone. It records what you charge, what each customer agreed to, what they used and what it costs to serve them, as real double-entry books. Financial statements, cash, burn, runway and revenue all come from that one record. Ask what your burn is, then ask which customer, agreement or assumption changed it.\n\nUnder the hood, Economico gives Claude deterministic business context: customized ledgers, one for every contract and right, an identity graph of your customers, vendors and people, and the contracts that connect them. Same inputs, same answer, every time. Try it on the TinyCRM Studio demo first.\n\nThe plugin connects to https://economi.co/mcp/claude after you sign in to Economico and choose the business it may use. What it can change: it records into your books and can reverse a recorded entry, imports from a Stripe account you connected, and emails an invitation to a coworker you name. It does not itself email your customers or other businesses, create public links, move money, buy or cancel plans, sign agreements or file taxes. Invoicing by email, shared report links and paid plans are in the full setup at economi.co/connect/; automatic invoice, reminder or receipt email you turn on there also runs when this plugin records the invoice or payment, and its invoice links open without sign-in. Burn and runway depend on the records and assumptions supplied.",
+  "version": "3.0.2",
   "author": {
     "name": "Economico",
     "email": "support@economi.co"
@@ -43,6 +43,6 @@
   },
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://economi.co/connect/",
-  "supportUrl": "https://github.com/economico/cfo-skills/issues",
+  "supportUrl": "https://github.com/economico/claude-plugin/issues",
   "termsOfServiceUrl": "https://economi.co/agreements/"
 }
