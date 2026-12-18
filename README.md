@@ -1,9 +1,10 @@
 # Economico for Claude
 
-Economico is the ERP for ambitious founders and their agents. Claude records what you charge,
-what each customer agreed to, what they used and what it costs to serve them, as real
-double-entry books. Financial statements, cash, burn, runway and revenue all come from that one
-record. Ask what your burn is, then ask which customer, agreement or assumption changed it.
+Economico is the custom ERP for founders who build with agents: an ERP shaped like your
+business, not your business bent to fit an ERP. Claude records what you charge, what each
+customer agreed to, what they used and what it costs to serve them, as real double-entry books.
+Financial statements, cash, burn, runway and revenue all come from that one record. Ask what
+your burn is, then ask which customer, agreement or assumption changed it.
 
 **Connect Economico and open TinyCRM Studio** from the connection screen to explore a fictional
 SaaS company's books before bringing your own. You can also connect an existing business or
@@ -38,5 +39,5 @@ The skills are in this plugin, and the connector serves the same skills over MCP
 `setup-company`, `manage-sales`, `manage-vendors`, `manage-people`, `hiring`, `fundraise`,
 `plan-and-track` and `investor-update`.
 
-Support: [github.com/economico/cfo-skills/issues](https://github.com/economico/cfo-skills/issues).
+Support: [github.com/economico/claude-plugin/issues](https://github.com/economico/claude-plugin/issues).
 Privacy: [economi.co/privacy](https://economi.co/privacy/).
